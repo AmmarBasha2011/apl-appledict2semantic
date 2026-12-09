@@ -1,20 +1,20 @@
 {
-  "name": "appledict2semantic",
-  "package": "appledict2semantic",
-  "version": "1.0.0",
-  "title": "مكتبة appledict2semantic — مكتبة appledict2semantic للغة APL للغة APL",
-  "description": "مكتبة appledict2semantic للغة APL. كلمات عربية للغة APL تلف حزمة appledict2semantic.",
-  "entry": "appledict2semantic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "appledict2semantic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "appledict2semantic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-appledict2semantic"
+ "name": "appledict2semantic",
+ "package": "appledict2semantic",
+ "version": "1.0.0",
+ "title": "مكتبة appledict2semantic للغة APL",
+ "description": "مكتبة appledict2semantic للغة APL. كلمات عربية للغة APL تلف حزمة appledict2semantic.",
+ "entry": "appledict2semantic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "appledict2semantic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "appledict2semantic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-appledict2semantic"
 }
