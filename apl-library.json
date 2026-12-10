@@ -3,7 +3,7 @@
  "package": "appledict2semantic",
  "version": "1.0.0",
  "title": "مكتبة appledict2semantic للغة APL",
- "description": "مكتبة appledict2semantic للغة APL. كلمات عربية للغة APL تلف حزمة appledict2semantic.",
+ "description": "تحويل HTML قاموس آبل إلى HTML دلالي بأسماء عربية: معالجة الملفات وتجميع كتل التعريف.",
  "entry": "appledict2semantic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
