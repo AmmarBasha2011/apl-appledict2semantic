@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة appledict2semantic للغة APL
 
 مكتبة appledict2semantic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `appledict2semantic`.
